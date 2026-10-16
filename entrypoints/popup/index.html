@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eat My Shorts</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="popup-container">
+      <header class="popup-header">
+        <div class="header-left">
+          <img src="/eat-my-short-logo.png" alt="Eat My Shorts" class="header-logo" width="50" height="50" loading="eager" />
+          <div class="header-titles">
+            <h1 class="popup-title">Eat My Shorts</h1>
+            <p class="popup-subtitle">Lock in or lose out</p>
+          </div>
+        </div>
+
+        <div class="header-center-actions">
+          <button class="action-icon-btn donate-btn" id="donate-btn" aria-label="Support Eat My Shorts" title="Support Eat My Shorts">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+          </button>
+          <button class="action-icon-btn theme-btn" id="theme-btn" aria-label="Toggle light/dark theme" title="Toggle theme">
+            <svg id="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg id="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="master-switch-wrap" title="Master toggle: Turn all on/off">
+          <label class="switch switch-master">
+            <input type="checkbox" id="toggle-master" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </header>
+
+      <main class="platform-list">
+        <div class="platform-item">
+          <div class="platform-info">
+            <img src="/youtube-logo.png" alt="YouTube" class="platform-icon" width="36" height="36" loading="eager" />
+            <div class="platform-text">
+              <span class="platform-name">YouTube Shorts</span>
+              <span class="platform-desc">Feed shelves, search & URLs</span>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggle-youtube" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="platform-item">
+          <div class="platform-info">
+            <img src="/instagram.png" alt="Instagram" class="platform-icon" width="36" height="36" loading="eager" />
+            <div class="platform-text">
+              <span class="platform-name">Instagram Reels</span>
+              <span class="platform-desc">Sidebar, feed & Explore</span>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggle-instagram" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="platform-item">
+          <div class="platform-info">
+            <img src="/facebook-logo.png" alt="Facebook" class="platform-icon" width="36" height="36" loading="eager" />
+            <div class="platform-text">
+              <span class="platform-name">Facebook Reels</span>
+              <span class="platform-desc">Carousels, sidebar & URLs</span>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggle-facebook" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="platform-item">
+          <div class="platform-info">
+            <img src="/tiktok-logo.png" alt="TikTok" class="platform-icon" width="36" height="36" loading="eager" />
+            <div class="platform-text">
+              <span class="platform-name">TikTok</span>
+              <span class="platform-desc">Feed scroll & direct videos</span>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggle-tiktok" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
